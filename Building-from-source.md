@@ -9,6 +9,8 @@ Minimally, you need to install the following dependencies:
   - Autoconf
   - Autoconf Archive
   - Automake
+  - Bison
+  - Flex
   - pkg-config
   - Git (needed if you want to use Method A)
 
@@ -17,7 +19,7 @@ If you want to also run the testing code, you need a *recent* version of Libchec
 If you're on Debian or a Debian-derivative such as Ubuntu, you can install them like this:
 
 ~~~sh
-sudo apt-get install autoconf-archive build-essential pkg-config
+sudo apt-get install autoconf-archive bison build-essential flex pkg-config
 
 # install libcheck from source
 (

@@ -14,7 +14,7 @@ Minimally, you need to install the following dependencies:
 
 If you want to also run the testing code, you need a *recent* version of Libcheck along with its development headers.
 
-If you're on Ubuntu, you can install them like this:
+If you're on Debian or a Debian-derivative such as Ubuntu, you can install them like this:
 
 ~~~sh
 sudo apt-get install autoconf-archive build-essential pkg-config
